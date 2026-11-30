@@ -65,7 +65,6 @@ DAS-Project-3-Group-4/
 ├── QuickSort.h
 ├── Benchmark.cpp
 ├── Benchmark.h
-├── test_merge_sort.cpp
 ├── resources/
 ├── .gitignore
 └── README.md
@@ -78,7 +77,6 @@ DAS-Project-3-Group-4/
 | MergeSort.cpp / .h | Merge Sort implementation and statistics |
 | QuickSort.cpp / .h | Quick Sort implementation and statistics |
 | Benchmark.cpp / .h | Timing, trials, validation, and CSV export |
-| test_merge_sort.cpp | Independent Merge Sort correctness tests |
 
 ## Getting Started
 
